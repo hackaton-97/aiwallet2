@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Wallet | Resources</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        /* Light mode styles */
+        html:not(.dark) { background-color: #ffffff !important;
+            color: #1a1a1a;
+        }
+        html:not(.dark) body { background-color: #ffffff !important;
+            color: #1a1a1a;
+        }
+        html:not(.dark) header {
+            background-color: #ffffff !important;
+            border-color: #e0e0e0 !important;
+            color: #1a1a1a;
+        }
+        html:not(.dark) footer {
+            background-color: #f5f5f5 !important;
+            color: #1a1a1a;
+            border-color: #e0e0e0 !important;
+        }
+        html:not(.dark) [class*="text-white"] {
+            color: #1a1a1a !important;
+        }
+        html:not(.dark) [class*="text-white/"] {
+            color: rgba(26, 26, 26, 0.8) !important;
+        }
+        html:not(.dark) [class*="bg-[#"],
+        html:not(.dark) [class*="bg-custom"] {
+            background-color: #f5f5f5 !important;
+        }
+        html:not(.dark) [class*="border-"] {
+            border-color: #e0e0e0 !important;
+        }
+    
+        html:not(.dark) [class*="text-[#A7C69F]"], html:not(.dark) [class*="text-custom-accent"] { color: #5a7a4f !important; }
+        html:not(.dark) svg { color: #1a1a1a !important; }
+        html:not(.dark) * { color: #1a1a1a !important; }
+        html:not(.dark) div { background-color: #ffffff !important; }
+        html:not(.dark) [class*="bg-"] { background-color: #ffffff !important; }
+        html:not(.dark) h1, html:not(.dark) h2, html:not(.dark) h3 { color: #1a1a1a !important; }
+        html:not(.dark) #profileModal {
+            background-color: transparent !important;
+        }
+        html:not(.dark) #profileModal > div {
+            background-color: #ffffff !important;
+            border-color: #5a7a4f !important;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+        }
+        html:not(.dark) #profileModal button,
+        html:not(.dark) #profileModal a {
+            color: #1a1a1a !important;
+        }
+        html:not(.dark) #profileModal button:last-child {
+            color: #ef4444 !important;
+        }
+        html:not(.dark) #profileModal button:hover,
+        html:not(.dark) #profileModal a:hover {
+            background-color: #f0f0f0 !important;
+        }
+        html:not(.dark) #profileAvatar {
+            border-color: #5a7a4f !important;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#333333",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<script src="../script.js" defer></script>
+</head>
+<body class="bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#ffffff]/20 px-4 py-3">
+<a href="index.html" class="flex items-center gap-4 text-white cursor-pointer hover:opacity-80 transition-opacity">
+<div class="size-6 text-[#A7C69F]">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">AIWallet</h2>
+</a>
+<div class="flex flex-1 justify-end gap-8">
+  <div class="flex items-center gap-9">
+    <a id="createPlanLink" class="hidden text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="createplan.html">Create Plan</a>
+    <a id="myPlansLink" class="hidden text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="myplans.html">My Plans</a>
+    <a id="dashboardLink" class="hidden text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="profile.html">Dashboard</a>
+    <a class="text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="overview.html">Overview</a>
+    <a class="text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="features.html">Features</a>
+    <a class="text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="pricing.html">Pricing</a>
+    <a class="text-white/80 text-sm font-medium leading-normal transition-colors hover:text-[#A7C69F] hover:drop-shadow-[0_0_8px_#A7C69F]" href="resources.html">Resources</a>
+  </div>
+<div class="flex gap-2">
+<button id="themeToggle" class="flex min-w-[40px] w-10 h-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-transparent border border-[#A7C69F]/50 text-white font-bold transition-all hover:bg-[#A7C69F]/10 hover:border-[#A7C69F] hover:shadow-[0_0_8px_#A7C69F_inset]" title="Toggle theme">
+<span id="themeIcon">🌙</span>
+</button>
+<div id="authButtons" class="flex gap-2">
+<a href="signup.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#A7C69F] text-[#333333] text-sm font-bold leading-normal tracking-[0.015em] transition-all hover:bg-white hover:shadow-[0_0_15px_#A7C69F] border border-[#A7C69F]">
+<span class="truncate">Get Started</span>
+</a>
+<a href="signin.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-transparent border border-[#A7C69F]/50 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-all hover:bg-[#A7C69F]/10 hover:border-[#A7C69F] hover:shadow-[0_0_8px_#A7C69F_inset]">
+<span class="truncate">Login</span>
+</a>
+</div>
+<div id="profileAvatar" class="hidden flex items-center justify-center w-10 h-10 rounded-lg bg-[#A7C69F] text-[#333333] font-bold text-lg cursor-pointer hover:shadow-[0_0_15px_#A7C69F] transition-all border border-[#A7C69F]" title="Profile" onclick="toggleProfileMenu()">
+<span id="avatarInitial">U</span>
+</div>
+</div>
+</div>
+</header>
+
+<!-- В main.html ЗАМЕНИТЬ весь блок Profile Menu Modal на этот: -->
+<!-- Profile Menu Modal -->
+<div id="profileModal" class="hidden fixed inset-0 z-50 flex items-start justify-end pt-20 pr-10" onclick="closeProfileMenuOnBackdrop(event)">
+<div class="bg-black/90 border border-[#A7C69F]/30 rounded-lg shadow-lg min-w-[200px] backdrop-blur-sm" onclick="event.stopPropagation()">
+<div class="p-4 space-y-3">
+<div class="text-white text-sm px-4 py-2 border-b border-[#A7C69F]/20">
+<p class="font-semibold"><span id="profileUsername">User</span></p>
+<p class="text-xs text-gray-400"><span id="profileEmail">email@example.com</span></p>
+</div>
+      <button type="button" id="infoDropdownButton" class="w-full text-left px-4 py-2 text-white flex items-center gap-2 hover:bg-[#A7C69F]/10 transition-colors rounded justify-between">
+  <span class="flex items-center gap-2"><span class="material-symbols-outlined" style="font-size: 20px; display: inline-flex;">info</span>Info</span>
+  <span class="material-symbols-outlined transition-transform" id="infoDropdownArrow" style="font-size:19px;">expand_more</span>
+</button>
+<div id="infoDropdownMenu" class="hidden flex flex-col gap-1 mb-1 px-2 pt-1 ">
+    <a href="overview.html" class="w-full text-left px-4 py-2 text-white hover:bg-[#A7C69F]/10 transition-colors rounded flex items-center gap-2"><span class="material-symbols-outlined" style="font-size:18px;">subject</span>Overview</a>
+    <a href="features.html" class="w-full text-left px-4 py-2 text-white hover:bg-[#A7C69F]/10 transition-colors rounded flex items-center gap-2"><span class="material-symbols-outlined" style="font-size:18px;">star</span>Features</a>
+    <a href="resources.html" class="w-full text-left px-4 py-2 text-white hover:bg-[#A7C69F]/10 transition-colors rounded flex items-center gap-2"><span class="material-symbols-outlined" style="font-size:18px;">book</span>Resources</a>
+</div>
+<button onclick="handleLogout()" class="w-full text-left px-4 py-2 text-white hover:bg-[#A7C69F]/10 transition-colors rounded flex items-center gap-2"><span class="material-symbols-outlined" style="font-size: 20px; display: inline-flex;">logout</span> Logout</button>
+<button onclick="handleDeleteAccount()" class="w-full text-left px-4 py-2 text-red-500 hover:bg-red-500/10 transition-colors rounded flex items-center gap-2"><span class="material-symbols-outlined" style="font-size: 20px; display: inline-flex;">delete</span> Delete Account</button>
+</div>
+</div>
+</div>
+<!-- HeroSection -->
+<div class="@container mt-10">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[400px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-center justify-center text-center px-4 pb-10 @[480px]:px-10" data-alt="Abstract futuristic digital grid background" style='background-image: linear-gradient(rgba(51, 51, 51, 0.7) 0%, rgba(51, 51, 51, 1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxp6mK-VKEugwB3-lLAqYry1167VH7mWdh-JN2S2rD58d5OTgHVNEopo54WDcHllvqFy6P1_UkH2D2ijmV1VE2uScjRv7FWTR-MiX9KyEbQOCmR7AefNtzrkynvGG2m-_qx2diYs38jWnimMKRXx7nZPYCNO2iknfuQtwP9bvAl5f4R89RE9N6P09RMGxllkmrsa17d0e9JqrV7GTXw2u6h_y1nYerVKeJd1Nv3UGv8B94IAuMR5qRreGbLJx79nGCynfY6fU5S7Ad");'>
+<div class="flex flex-col gap-2">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">AIWallet Knowledge Core</h1>
+<h2 class="text-white/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Access guides, tutorials, and insights to maximize your financial intelligence.</h2>
+</div>
+<label class="flex flex-col min-w-40 h-14 w-full max-w-[480px] @[480px]:h-16">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full border border-[#A7C69F]/50 bg-[#333333]/50 backdrop-blur-sm focus-within:border-[#A7C69F] focus-within:shadow-[0_0_12px_rgba(167,198,159,0.5)] transition-all">
+<div class="text-[#A7C69F] flex items-center justify-center pl-[15px]">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input id="searchInput" class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-0 bg-transparent h-full placeholder:text-white/50 px-3 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal" placeholder="Search for a resource..." value=""/>
+<style>
+  html:not(.dark) input::placeholder {
+    color: #999999 !important;
+    opacity: 1;
+  }
+  html:not(.dark) input {
+    color: #1a1a1a !important;
+  }
+</style>
+<div class="flex items-center justify-center pr-[7px]">
+<button id="searchBtn" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-[#A7C69F] text-[#333333] text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:shadow-[0_0_12px_rgba(167,198,159,0.7)] transition-shadow">
+<span class="truncate">Search</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Chips -->
+<div class="flex flex-wrap justify-center gap-4 p-6 overflow-x-auto mt-6" id="categoryButtons">
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#A7C69F] px-6" data-category="all">
+<p class="text-[#333333] text-base font-bold leading-normal">All Resources</p>
+</button>
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#ffffff]/10 hover:bg-[#ffffff]/20 px-6 transition-colors" data-category="getting-started">
+<p class="text-white text-base font-medium leading-normal">Getting Started</p>
+</button>
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#ffffff]/10 hover:bg-[#ffffff]/20 px-6 transition-colors" data-category="security-guides">
+<p class="text-white text-base font-medium leading-normal">Security Guides</p>
+</button>
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#ffffff]/10 hover:bg-[#ffffff]/20 px-6 transition-colors" data-category="feature-tutorials">
+<p class="text-white text-base font-medium leading-normal">Feature Tutorials</p>
+</button>
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#ffffff]/10 hover:bg-[#ffffff]/20 px-6 transition-colors" data-category="market-insights">
+<p class="text-white text-base font-medium leading-normal">Market Insights</p>
+</button>
+<button class="category-btn flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#ffffff]/10 hover:bg-[#ffffff]/20 px-6 transition-colors" data-category="faq">
+<p class="text-white text-base font-medium leading-normal">FAQ</p>
+</button>
+<style>
+  html:not(.dark) .category-btn {
+    background-color: #f0f0f0 !important;
+  }
+  html:not(.dark) .category-btn p {
+    color: #1a1a1a !important;
+  }
+  html:not(.dark) .category-btn.bg-\[#A7C69F\] {
+    background-color: #5a7a4f !important;
+  }
+  html:not(.dark) .category-btn.bg-\[#A7C69F\] p {
+    color: #ffffff !important;
+  }
+  html:not(.dark) .category-btn:hover {
+    background-color: #e0e0e0 !important;
+  }
+</style>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 p-4 mt-6" id="resourcesGrid">
+<div class="resource-card flex flex-col gap-4 p-5 rounded-lg border border-solid border-white/10 hover:border-[#A7C69F]/80 hover:shadow-[0_0_20px_rgba(167,198,159,0.3)] transition-all cursor-pointer" data-category="security-guides" data-title="Securing Your Digital Assets" data-description="An overview of best practices for wallet security.">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold tracking-widest text-[#A7C69F]">GUIDE</span>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-white text-lg font-bold leading-normal">Securing Your Digital Assets</p>
+<p class="text-white/60 text-sm font-normal leading-normal">An overview of best practices for wallet security.</p>
+</div>
+<p class="text-[#A7C69F] text-sm font-bold leading-normal mt-auto">Read More</p>
+</div>
+<div class="resource-card flex flex-col gap-4 p-5 rounded-lg border border-solid border-white/10 hover:border-[#A7C69F]/80 hover:shadow-[0_0_20px_rgba(167,198,159,0.3)] transition-all cursor-pointer" data-category="faq" data-title="Frequently Asked Questions" data-description="Quick answers to the most common user inquiries.">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold tracking-widest text-[#A7C69F]">FAQ</span>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-white text-lg font-bold leading-normal">Frequently Asked Questions</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Quick answers to the most common user inquiries.</p>
+</div>
+<p class="text-[#A7C69F] text-sm font-bold leading-normal mt-auto">View</p>
+</div>
+<div class="resource-card flex flex-col gap-4 p-5 rounded-lg border border-solid border-white/10 hover:border-[#A7C69F]/80 hover:shadow-[0_0_20px_rgba(167,198,159,0.3)] transition-all cursor-pointer" data-category="market-insights" data-title="The Future of AI in Personal Finance" data-description="An analysis of upcoming trends and their impact.">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold tracking-widest text-[#A7C69F]">ARTICLE</span>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-white text-lg font-bold leading-normal">The Future of AI in Personal Finance</p>
+<p class="text-white/60 text-sm font-normal leading-normal">An analysis of upcoming trends and their impact.</p>
+</div>
+<p class="text-[#A7C69F] text-sm font-bold leading-normal mt-auto">Read More</p>
+</div>
+<div class="resource-card flex flex-col gap-4 p-5 rounded-lg border border-solid border-white/10 hover:border-[#A7C69F]/80 hover:shadow-[0_0_20px_rgba(167,198,159,0.3)] transition-all cursor-pointer" data-category="feature-tutorials" data-title="Setting Up Your First Automated Investment" data-description="A step-by-step video guide to get you started.">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold tracking-widest text-[#A7C69F]">TUTORIAL</span>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-white text-lg font-bold leading-normal">Setting Up Your First Automated Investment</p>
+<p class="text-white/60 text-sm font-normal leading-normal">A step-by-step video guide to get you started.</p>
+</div>
+<p class="text-[#A7C69F] text-sm font-bold leading-normal mt-auto">View</p>
+</div>
+</div>
+<div id="noResults" class="hidden flex flex-col items-center justify-center gap-4 p-8 text-center">
+<p class="text-white text-lg font-bold leading-normal">No available resource :(</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Try adjusting your search or filter criteria</p>
+</div>
+<!-- Footer -->
+<footer class="flex flex-col items-center justify-between gap-6 border-t border-white/10 py-8 px-4 text-center md:flex-row md:text-left">
+<div class="flex items-center gap-3">
+<div class="size-4">
+<svg class="text-primary" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<p class="text-sm text-white/60">© 2024 AIWallet. All rights reserved.</p>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-sm text-white/60 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-sm text-white/60 hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="text-sm text-white/60 hover:text-white transition-colors" href="#">Contact</a>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const searchInput = document.getElementById('searchInput');
+  const searchBtn = document.getElementById('searchBtn');
+  const categoryButtons = document.querySelectorAll('.category-btn');
+  const resourceCards = document.querySelectorAll('.resource-card');
+  const noResults = document.getElementById('noResults');
+  const resourcesGrid = document.getElementById('resourcesGrid');
+  
+  let currentCategory = 'all';
+  let currentSearch = '';
+
+  // Функция фильтрации и поиска
+  function filterResources() {
+    let visibleCount = 0;
+
+    resourceCards.forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      const cardTitle = card.getAttribute('data-title').toLowerCase();
+      const cardDescription = card.getAttribute('data-description').toLowerCase();
+      
+      // Проверка категории
+      const categoryMatch = currentCategory === 'all' || cardCategory === currentCategory;
+      
+      // Проверка поиска
+      const searchTerm = currentSearch.toLowerCase();
+      const searchMatch = cardTitle.includes(searchTerm) || cardDescription.includes(searchTerm);
+      
+      // Показать карточку если совпадают оба условия
+      if (categoryMatch && searchMatch) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    // Показать/скрыть сообщение об отсутствии результатов
+    if (visibleCount === 0) {
+      noResults.classList.remove('hidden');
+      resourcesGrid.style.display = 'none';
+    } else {
+      noResults.classList.add('hidden');
+      resourcesGrid.style.display = 'grid';
+    }
+  }
+
+  // Обработчик клика по категориям
+  categoryButtons.forEach(btn => {
+    btn.addEventListener('click', function() {
+      // Обновить активную кнопку
+      categoryButtons.forEach(b => {
+        b.classList.remove('bg-[#A7C69F]');
+        b.classList.add('bg-[#ffffff]/10', 'hover:bg-[#ffffff]/20');
+        b.querySelector('p').classList.remove('text-[#333333]', 'font-bold');
+        b.querySelector('p').classList.add('text-white', 'font-medium');
+      });
+      
+      this.classList.remove('bg-[#ffffff]/10', 'hover:bg-[#ffffff]/20');
+      this.classList.add('bg-[#A7C69F]');
+      this.querySelector('p').classList.remove('text-white', 'font-medium');
+      this.querySelector('p').classList.add('text-[#333333]', 'font-bold');
+      
+      currentCategory = this.getAttribute('data-category');
+      filterResources();
+    });
+  });
+
+  // Обработчик кнопки поиска - ТОЛЬКО при нажатии кнопки
+  searchBtn.addEventListener('click', function() {
+    currentSearch = searchInput.value;
+    filterResources();
+  });
+
+  // Обработчик Enter в поле поиска
+  searchInput.addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+      currentSearch = searchInput.value;
+      filterResources();
+    }
+  });
+});
+
+// Check user status on page load
+window.addEventListener('load', function() {
+  checkUserStatus();
+  
+  // Info dropdown button handler is added by script.js via event delegation
+  
+  // Ensure profile avatar has click handler
+  const profileAvatar = document.getElementById('profileAvatar');
+  if (profileAvatar && !profileAvatar.hasAttribute('data-listener-attached')) {
+    profileAvatar.addEventListener('click', toggleProfileMenu);
+    profileAvatar.setAttribute('data-listener-attached', 'true');
+  }
+  
+  // Add click handlers to all auth buttons to check login status
+  const allAuthLinks = document.querySelectorAll('a[href="signup.html"], a[href="signin.html"]');
+  allAuthLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      const userId = localStorage.getItem('userId');
+      if (userId) {
+        e.preventDefault();
+        window.location.href = 'profile.html';
+      }
+    });
+  });
+});
+
+function checkUserStatus() {
+  const userId = localStorage.getItem('userId');
+  const username = localStorage.getItem('username');
+  const authButtons = document.getElementById('authButtons');
+  const profileAvatar = document.getElementById('profileAvatar');
+  const avatarInitial = document.getElementById('avatarInitial');
+  
+  if (userId && username) {
+    if (authButtons) authButtons.classList.add('hidden');
+    if (profileAvatar) {
+      profileAvatar.classList.remove('hidden');
+      
+      // Update avatar in header
+      const userAvatar = localStorage.getItem('userAvatar');
+      if (userAvatar) {
+        // Show image if exists
+        profileAvatar.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = userAvatar;
+        img.className = 'w-full h-full rounded-lg object-cover';
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', toggleProfileMenu);
+        profileAvatar.appendChild(img);
+      } else {
+        // Show initial if no image
+        if (avatarInitial) avatarInitial.textContent = username.charAt(0).toUpperCase();
+        // Ensure span exists
+        if (!profileAvatar.querySelector('span')) {
+          profileAvatar.innerHTML = `<span id="avatarInitial">${username.charAt(0).toUpperCase()}</span>`;
+        }
+      }
+    }
+    
+    // Sync header links - hide navigation links when logged in
+    if (typeof syncHeaderLinks === 'function') {
+      syncHeaderLinks();
+    }
+  } else {
+    if (authButtons) authButtons.classList.remove('hidden');
+    if (profileAvatar) profileAvatar.classList.add('hidden');
+    
+    // Sync header links - show all navigation links when not logged in
+    if (typeof syncHeaderLinks === 'function') {
+      syncHeaderLinks();
+    }
+  }
+}
+
+function toggleProfileMenu(e) {
+  if (e) e.stopPropagation();
+  const profileModal = document.getElementById('profileModal');
+  const username = localStorage.getItem('username');
+  const email = localStorage.getItem('email');
+  
+  if (!profileModal) {
+    console.error('Profile modal not found');
+    return;
+  }
+  
+  const profileUsername = document.getElementById('profileUsername');
+  const profileEmail = document.getElementById('profileEmail');
+  
+  if (profileUsername) profileUsername.textContent = username || 'User';
+  if (profileEmail) profileEmail.textContent = email || 'email@example.com';
+  
+  if (profileModal.classList.contains('hidden')) {
+    profileModal.classList.remove('hidden');
+  } else {
+    profileModal.classList.add('hidden');
+  }
+}
+
+// Make function globally accessible
+window.toggleProfileMenu = toggleProfileMenu;
+
+function handleLogout() {
+  if (confirm('Are you sure you want to logout?')) {
+    localStorage.removeItem('userId');
+    localStorage.removeItem('username');
+    localStorage.removeItem('email');
+    document.getElementById('profileModal').classList.add('hidden');
+    setTimeout(function() {
+      checkUserStatus();
+      window.location.href = 'resources.html';
+    }, 100);
+  }
+}
+
+function handleDeleteAccount() {
+  if (confirm('Are you sure you want to delete your account? This action cannot be undone!')) {
+    const userId = localStorage.getItem('userId');
+    let users = JSON.parse(localStorage.getItem('aiwallet_users') || '[]');
+    users = users.filter(u => u.id !== userId);
+    localStorage.setItem('aiwallet_users', JSON.stringify(users));
+    localStorage.removeItem('userId');
+    localStorage.removeItem('username');
+    localStorage.removeItem('email');
+    alert('Account deleted successfully');
+    document.getElementById('profileModal').classList.add('hidden');
+    setTimeout(function() {
+      checkUserStatus();
+      window.location.href = 'resources.html';
+    }, 100);
+  }
+}
+
+document.addEventListener('click', function(e) {
+  const profileModal = document.getElementById('profileModal');
+  const profileAvatar = document.getElementById('profileAvatar');
+  const infoDropdownButton = document.getElementById('infoDropdownButton');
+  const infoDropdownMenu = document.getElementById('infoDropdownMenu');
+  
+  if (profileModal && !profileModal.classList.contains('hidden')) {
+    // Check if click is on a button or link inside the modal
+    const clickedButton = e.target.closest('button, a');
+    const isInsideModal = profileModal.contains(e.target);
+    const isOnAvatar = profileAvatar && profileAvatar.contains(e.target);
+    const isOnInfoButton = infoDropdownButton && infoDropdownButton.contains(e.target);
+    const isOnInfoMenu = infoDropdownMenu && infoDropdownMenu.contains(e.target);
+    
+    // Close Info dropdown if clicking outside of it (but not on the button)
+    if (infoDropdownMenu && !infoDropdownMenu.classList.contains('hidden')) {
+      if (!isOnInfoButton && !isOnInfoMenu) {
+        infoDropdownMenu.classList.add('hidden');
+        const infoDropdownArrow = document.getElementById('infoDropdownArrow');
+        if (infoDropdownArrow) {
+          infoDropdownArrow.style.transform = 'rotate(0deg)';
+        }
+      }
+    }
+    
+    // Close only if clicking outside the modal and not on the avatar
+    if (!isInsideModal && !isOnAvatar) {
+      profileModal.classList.add('hidden');
+      // Also close Info dropdown if modal is closing
+      if (infoDropdownMenu && !infoDropdownMenu.classList.contains('hidden')) {
+        infoDropdownMenu.classList.add('hidden');
+        const infoDropdownArrow = document.getElementById('infoDropdownArrow');
+        if (infoDropdownArrow) {
+          infoDropdownArrow.style.transform = 'rotate(0deg)';
+        }
+      }
+    }
+    // Don't close if clicking on buttons/links inside the modal
+  }
+});
+</script>
+</body></html>
+
+
+
+
+
+
+
+
